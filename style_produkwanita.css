@@ -1,0 +1,133 @@
+:root {
+    --primary: #dbd8d8;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+    border: none;
+    text-decoration: none;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+
+}
+
+.box {
+    position: relative;
+    min-height: 500px;
+    border: 1px solid #ddd;
+}
+
+.box .logo { 
+    font-size: 20px;
+    font-weight: 700;
+    color: #1E90FF;
+    text-decoration: underline;
+    font-style: italic;
+
+    position: absolute;
+    left: 20px;  
+    top: 50%;
+    transform: translateY(-50%); 
+}
+
+.produk {
+    width: 90%;
+    margin-left: auto;
+    margin-right: 0;
+    padding: 20px;
+    background: white;
+
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.produk .produk-title {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 25px;
+    position: relative;
+    color: black;
+}
+
+.produk .menu-list {
+    display: flex;
+    justify-content: flex-end;
+    width: 100%;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin: auto 4rem;
+}
+
+.produk .menu-list .menu-card img {
+    border-radius: 10px;
+    width: 100%;
+}
+
+.produk .menu-card .menu-card-title {
+    margin: 1rem 1rem 0.5rem;
+    text-align: left;
+}
+
+.produk .menu-card .menu-card-price {
+    margin-top: auto;
+    text-align: left;
+    margin-left: 1rem;
+    margin-bottom: 1rem;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 5rem;
+    justify-content: center;
+}
+
+.menu-card {
+    width: 22%;
+    background: white;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    color: black;
+}
+
+.menu-card p,
+.menu-card h3 {
+    color: black;           
+}
+
+.row .menu-card img {
+    border-radius: 10px;
+    width: 100%;
+}
+
+.row .menu-card .menu-card-title {
+    margin: 1rem 1rem 0.5rem;
+    text-align: left;
+}
+
+.row .menu-card .menu-card-price {
+    margin-top: auto;
+    text-align: left;
+    margin-left: 1rem;
+    margin-bottom: 1rem;
+}
+
+.menu-card {
+    width: 22%;
+    text-align: center;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.menu-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}

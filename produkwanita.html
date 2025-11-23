@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alegan store</title>
+    <link rel="stylesheet" href="style_home_page.css">
+    <title>Alegan Store</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link rel="stylesheet" href="style_produkpria.css">
+</head>
+<body>
+    <!--NAVBAR-->
+    <nav class="navbar">
+        <a href="#" class="logo">Alegan Store</a>
+        <div class="search-box">
+            <input type="text" placeholder="Pencarian">
+            <a href="#" id="search"><i data-feather="search"></i></a>
+        </div>
+        <div class="icons">
+            <a href="loginpage.html" id="account"><i data-feather="user"></i></a>
+        </div>
+    </nav>
+    <div class="menu">
+        <a href="produkpria.html">PRIA</a>
+        <a href="produkwanita.html">WANITA</a>
+        <a href="koleksi.html">KOLEKSI</a>
+    </div>
+    <!--NAVBAR-->
+    <section>
+        <div class="box">
+            <a href="homepage.html" class="logo">Alegan Store</a>
+            <div class="produk" id="produkwanita-list">
+                <span class="produk-title">WANITA</span>
+                <br>
+                <div class="menu-list">
+                    <script>
+                        const daftarproduk = [
+                            {id: 25, img: "image/sepatu wanita 1.jpg", title: "Skechers Slip-Ins Max Cushioning Elite 2.0 Women's Running Shoes - Rose", price: "Rp 1.399.000"},
+                            {id: 26, img: "image/sepatu wanita 2.jpg", title: "Skechers On-The-Go Flex Radiant Women's Lifestyle Shoes - Black", price: "Rp Rp 1.199.000"},
+                            {id: 27, img: "image/sepatu wanita 7.jpg", title: "Slip-Ins Glide-Step Pro Women's Training Shoes - White", price: "Rp 1.399.000"},
+                            {id: 28, img: "image/sepatu wanita 8.jpg", title: "Skechers Hillcrest Women's Sneaker - Taupe", price: "Rp 1.099.000"},
+                            {id: 29, img: "image/sepatu wanita 3.jpg", title: "Skechers Skech Cloud Women's Training Shoes - Black", price: "Rp 1.099.000"},
+                            {id: 30, img: "image/sepatu wanita 4.jpg", title: "Skechers Slip-Ins Bobs Squad 4 Women's Sneaker - White", price: "Rp 1.099.000"},
+                            {id: 31, img: "image/sepatu wanita 5.jpg", title: "Slip-Ins Arch Fit Glide Step Women's Sneakers - Grey", price: "Rp 1.399.000"},
+                            {id: 32, img: "image/sepatu wanita 6.jpg", title: "Skechers Slip-Ins Go Walk Smart 3 Women's Walking Shoes - Black", price: "Rp 1.199.000"},
+                        ];
+
+                        let  produkwanitaabox= document.querySelector("#produkwanita-list .menu-list");
+
+                        daftarproduk.forEach(produk => {
+                            produkwanitaabox.innerHTML += `
+                                <a href="detailproduk.html?id=${produk.id}" class="menu-card">
+                                    <img src="${produk.img}">
+                                    <p class="menu-card-title">${produk.title}</p>
+                                    <h3 class="menu-card-price">${produk.price}</h3>
+                                </a>
+                            `;
+                        });
+                    </script>
+                </div>
+            </div> 
+        </div>         
+    </section>
+    <script>
+        feather.replace();
+    </script>
+</body>
+</html>

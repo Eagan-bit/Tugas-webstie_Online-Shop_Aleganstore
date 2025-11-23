@@ -1,0 +1,111 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    padding: 40px;
+}
+
+.container {
+    display: flex;
+    gap: 60px;
+    align-items: flex-start;
+}
+
+.left img {
+    width: 420px;
+}
+
+.right {
+    width: 400px;
+}
+
+.right h2 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.right h3 {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+
+.section {
+    margin-bottom: 25px;
+}
+
+.label {
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.size-box {
+    display: flex;
+    gap: 10px;
+}
+
+.size-btn {
+    padding: 10px 20px;
+    border: 2px solid #000;
+    background: #fff;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.2s;
+}
+
+.size-btn:hover {
+    background-color: #c6c6c6;
+}
+
+.size-btn.active {
+    background: #000;
+    color: #fff;
+}
+
+.size-options {
+    display: flex;
+    gap: 10px;
+}
+
+.qty-box {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.qty-box button {
+    width: 35px;
+    height: 35px;
+    border: none;
+    background: #ffffff;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.btn-beli {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background: #0056B3;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    color: #ffffff;
+    border: 2px solid transparent;
+    transition: 0.2s ease;
+}
+
+.btn-beli:hover {
+    background: transparent;
+    border: 2px solid #0056B3;
+    color: black;
+}
+
+.btn-beli:active {
+    background: transparent;
+    border: 2px solid #0056B3;
+    color: black;
+    transform: scale(0.98);
+}
+
